@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXURI - Transform Your Day with Luxurious Care</title>
+    <meta name="description" content="Experience professional beauty treatments and luxurious care packages. Transform your beauty routine with our premium services.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor"/>
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <span>LUXURI</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About Us</a>
+                    <a href="#packages" class="nav-link">Our Packages</a>
+                    <a href="#contact" class="nav-link">Contact Us</a>
+                </div>
+                <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Book Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-label">WELCOME TO LUXURI</div>
+                    <h1>TRANSFORM YOUR DAY WITH <span class="gradient-text">Luxurious</span> CARE</h1>
+                    <p>Step into a world where beauty meets luxury. Our expert treatments are designed to make you feel beautiful, confident, and refreshed every single day.</p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary large">Get Started →</button>
+                        <button class="btn btn-outline large">▶ Watch Video</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <div class="image-glow"></div>
+                        <img src="hero-model.jpg" alt="Beautiful woman" id="hero-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-header center">
+                <h2>FEEL BEAUTIFUL EVERY DAY FOR YOU!</h2>
+                <p>Our comprehensive beauty treatments are crafted to enhance your natural beauty and boost your confidence.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon pink">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>FAST & EFFICIENT</h3>
+                    <p>Quick appointments with maximum results</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon blue">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>PREMIUM QUALITY</h3>
+                    <p>Only the finest products and ingredients</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon purple">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>EXPERT PROFESSIONALS</h3>
+                    <p>Certified beauty experts with years of experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Gallery Section -->
+    <section class="gallery" id="treatments">
+        <div class="container-full">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="gallery-1.jpg" alt="Facial treatment" id="gallery-1">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-spa"></i>
+                            <h4>FACIAL TREATMENTS</h4>
+                            <p>Rejuvenate your skin with our premium facials</p>
+                            <button class="btn btn-small">View More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item featured">
+                    <img src="gallery-2.jpg" alt="Makeup artistry" id="gallery-2">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-paint-brush"></i>
+                            <h4>MAKEUP ARTISTRY</h4>
+                            <p>Professional makeup for any occasion</p>
+                            <button class="btn btn-small">View More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery-3.jpg" alt="Hair styling" id="gallery-3">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-cut"></i>
+                            <h4>HAIR STYLING</h4>
+                            <p>Expert cuts and styling services</p>
+                            <button class="btn btn-small">View More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="packages" id="packages">
+        <div class="container">
+            <div class="section-header center">
+                <h2>PAMPER YOURSELF AT EVERY BUDGET</h2>
+                <p>Choose from our carefully curated packages designed to suit every need and budget.</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-header">
+                        <div class="package-label">STARTER PACKAGE</div>
+                        <div class="package-price"><span class="currency">$</span><span class="amount">149</span></div>
+                        <p class="package-subtitle">Perfect for first-timers</p>
+                    </div>
+                    <div class="package-features">
+                        <div class="feature-item">✓ Basic Facial Treatment</div>
+                        <div class="feature-item">✓ Eyebrow Shaping</div>
+                        <div class="feature-item">✓ Upper Lip Threading</div>
+                        <div class="feature-item">✓ Basic Manicure</div>
+                        <div class="feature-item">✓ Head Massage (15 min)</div>
+                        <div class="feature-item">✓ Complimentary Beverage</div>
+                    </div>
+                    <button class="btn btn-outline full-width">Choose Package</button>
+                </div>
+
+                <div class="package-card featured">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="package-header">
+                        <div class="package-label">PREMIUM PACKAGE</div>
+                        <div class="package-price"><span class="currency">$</span><span class="amount">299</span></div>
+                        <p class="package-subtitle">Our bestselling package</p>
+                    </div>
+                    <div class="package-features">
+                        <div class="feature-item">✓ Advanced Facial Treatment</div>
+                        <div class="feature-item">✓ Full Face Threading</div>
+                        <div class="feature-item">✓ Professional Makeup</div>
+                        <div class="feature-item">✓ Spa Manicure & Pedicure</div>
+                        <div class="feature-item">✓ Hair Styling</div>
+                        <div class="feature-item">✓ Full Body Massage (30 min)</div>
+                        <div class="feature-item">✓ Aromatherapy Session</div>
+                        <div class="feature-item">✓ Premium Refreshments</div>
+                    </div>
+                    <button class="btn btn-white full-width">Choose Package</button>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-header">
+                        <div class="package-label">LUXURY PACKAGE</div>
+                        <div class="package-price"><span class="currency">$</span><span class="amount">490</span></div>
+                        <p class="package-subtitle">Ultimate luxury experience</p>
+                    </div>
+                    <div class="package-features">
+                        <div class="feature-item">✓ Signature Luxury Facial</div>
+                        <div class="feature-item">✓ Complete Hair Treatment</div>
+                        <div class="feature-item">✓ Bridal/Event Makeup</div>
+                        <div class="feature-item">✓ Luxury Mani-Pedi</div>
+                        <div class="feature-item">✓ Advanced Hair Styling</div>
+                        <div class="feature-item">✓ Full Body Spa (60 min)</div>
+                        <div class="feature-item">✓ Premium Skin Treatment</div>
+                        <div class="feature-item">✓ VIP Lounge Access</div>
+                    </div>
+                    <button class="btn btn-outline full-width">Choose Package</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-image">
+                    <div class="image-circle">
+                        <img src="contact-model.jpg" alt="Beauty consultant" id="contact-img">
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <div class="section-header">
+                        <h2>GET IN TOUCH WITH US TODAY!</h2>
+                        <p>Ready to book your appointment? Fill out the form and we'll get back to you within 24 hours.</p>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">YOUR NAME *</label>
+                                <input type="text" id="name" required placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">EMAIL ADDRESS *</label>
+                                <input type="email" id="email" required placeholder="your.email@example.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">PHONE NUMBER *</label>
+                                <input type="tel" id="phone" required placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">INTERESTED IN *</label>
+                                <select id="service" required>
+                                    <option value="">Select a service</option>
+                                    <option value="starter">Starter Package</option>
+                                    <option value="premium">Premium Package</option>
+                                    <option value="luxury">Luxury Package</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">YOUR MESSAGE</label>
+                            <textarea id="message" rows="5" placeholder="Tell us about your beauty goals..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary large">Send Message →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <div class="section-header center">
+                <h2>FREQUENTLY ASKED QUESTIONS</h2>
+                <p>Find answers to common questions about our services and booking process.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What services are included in your packages?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Each package includes a carefully curated selection of treatments tailored to your beauty needs.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How do I book an appointment?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can book by clicking "Book Now" or filling out our contact form. We recommend booking 48 hours in advance.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer gift certificates?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! Gift certificates are available for all packages and make perfect gifts for any occasion.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span>LUXURI</span>
+                    </div>
+                    <p class="footer-tagline">YOUR BEAUTY JOURNEY STARTS HERE</p>
+                    <p>Experience the perfect blend of luxury and expertise.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Beauty Street, NY 10001</li>
+                        <li><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@luxuri.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 LUXURI Beauty Salon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
